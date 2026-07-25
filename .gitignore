@@ -1,0 +1,23 @@
+# Environnement virtuel
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Modele MediaPipe (a telecharger separement, voir README)
+*.task
+
+# Dessins sauvegardes par l'application
+dessin_*.png
+
+# Fichiers systeme
+.DS_Store
+Thumbs.db
+
+# Environnements / IDE
+.vscode/
+.idea/
